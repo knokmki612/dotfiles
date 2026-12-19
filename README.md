@@ -52,7 +52,7 @@ Linux 側に `git`、`curl`、POSIX 互換シェルを用意します。その�
    ```sh
    git clone https://github.com/knokmki612/dotfiles.git
    cd dotfiles
-   ~/.local/bin/mise exec github:knokmki612/dotfile-installer@1.3.0 -- dotfile-installer
+   ~/.local/bin/mise exec github:knokmki612/dotfile-installer@1.4.0 -- dotfile-installer
    ```
 
    2 回目以降は、リポジトリのルートで `dotfile-installer` を実行するだけで
@@ -62,7 +62,9 @@ dotfile-installer はリポジトリ内の各ファイルに対し、相対パ�
 `.` を付けてホームディレクトリにシンボリックリンクを作成します。
 例えば `bashrc` は `~/.bashrc`、`config/mise/config.toml` は
 `~/.config/mise/config.toml` になります。
-端末ごとにリンク対象から除外したいファイルは `~/.dotfileignore` に記載します。
+
+全端末でリンク対象から除外するパスは [`.dotfileignore`](.dotfileignore) に、
+端末固有の除外パスは `~/.dotfileignore` に記載します。
 
 ### 開発環境のセットアップ
 
