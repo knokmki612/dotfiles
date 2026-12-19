@@ -36,6 +36,10 @@ properties:
         source: winget
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       settings:
+        id: Cockos.REAPER
+        source: winget
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      settings:
         id: Avidemux.Avidemux
         source: winget
     - resource: Microsoft.WinGet.DSC/WinGetPackage
@@ -57,4 +61,8 @@ properties:
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       settings:
         id: WinDirStat.WinDirStat
+        source: winget
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      settings:
+        id: Valve.Steam
         source: winget
