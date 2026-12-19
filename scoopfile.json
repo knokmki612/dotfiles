@@ -1,0 +1,13 @@
+{
+  "buckets": [
+    { "Name": "main", "Source": "https://github.com/ScoopInstaller/Main" },
+    { "Name": "games", "Source": "https://github.com/Calinou/scoop-games" }
+  ],
+  "apps": [
+    { "Name": "qaac", "Source": "main" },
+    { "Name": "duckstation", "Source": "games" },
+    { "Name": "pcsx2", "Source": "games" },
+    { "Name": "ppsspp", "Source": "games" },
+    { "Name": "rpcs3", "Source": "games" }
+  ]
+}
