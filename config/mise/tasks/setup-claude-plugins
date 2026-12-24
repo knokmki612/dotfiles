@@ -16,7 +16,7 @@ marketplaces=(
 
 # Plugins to install as <plugin>@<marketplace>. `claude plugin install` writes
 # enabledPlugins to ~/.claude/settings.json itself, so no override side is
-# needed. Updates ride Claude Code's built-in autoUpdate.
+# needed.
 plugins=(
   "example-skills@anthropic-agent-skills"
   "typescript-lsp@claude-plugins-official"
@@ -49,4 +49,12 @@ do
   then
     claude plugin install "$p" --scope user
   fi
+done
+
+# `claude plugin marketplace update` refreshes only the listings, and no command
+# updates every plugin at once, so update each plugin explicitly.
+claude plugin marketplace update
+for p in "${plugins[@]}"
+do
+  claude plugin update "$p" --scope user
 done
