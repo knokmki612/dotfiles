@@ -6,7 +6,6 @@ fi
 
 skills=(
   "GoogleChrome/modern-web-guidance modern-web-guidance"
-  "anthropics/skills frontend-design"
   "cloudflare/skills cloudflare"
   "cloudflare/skills wrangler"
   "google/skills gcloud"
